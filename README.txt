@@ -1,8 +1,8 @@
 PLANETSIDE EXPLORATION TECHNOLOGIES
-VERSION 1.0.1
-for KERBAL SPACE PROGRAM 1.11.0+ BREAKING GROUND
+VERSION 1.0.3
+for KERBAL SPACE PROGRAM 1.12.0+ BREAKING GROUND
 
-Thanks you for downloading Planetside Exploration Technologies, a mod for KSP version 1.11.0+ by Benjee10.
+Thanks you for downloading Planetside Exploration Technologies, a mod for KSP version 1.12.0+ by Benjee10.
 
 Planetside Exploration Technologies adds a number of parts based on the NASA Multi-Mission Space Exploration Vehicle, as well as an extensive set of modular surface base parts. Additionally, Planetside adds a new type of power source - wind turbines, which can be deployed on atmospheric bodies to generate ElectricCharge. Wind Turbines come in a number of types, specialised for different atmospheric conditions. Difficulty settings are provided for wind power.
 
@@ -15,6 +15,10 @@ Planetside requires B9PartSwitch, ModuleManager, HabTechProps, and bundles Benje
 The KSP BREAKING GROUND DLC is required for full functionality. 
 
 CHANGELOG
+
+1.0.3 - PUBLIC RELEASE
+- Migrated plugin build to KSPBuildTools
+- Updated KSP compatibility to 1.12.x
 
 1.0.1 - PUBLIC RELEASE
 - Adjusted IVA props
