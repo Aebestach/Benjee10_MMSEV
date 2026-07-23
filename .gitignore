@@ -1,0 +1,11 @@
+bin/
+obj/
+Source/bin/
+Source/obj/
+*.user
+*.props.user
+.vs/
+
+# Built output copied into GameData by KSPBuildTools
+GameData/Benjee10_MMSEV/Plugins/PlanetsideExplorationTechnologies.dll
+GameData/Benjee10_MMSEV/Plugins/PlanetsideExplorationTechnologies.pdb

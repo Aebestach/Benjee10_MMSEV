@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="Source/PlanetsideExplorationTechnologies.csproj" Id="0757be64-941b-4279-a838-0eedd06de499" />
+</Solution>
